@@ -1,0 +1,20 @@
+# сборка
+/build/
+/cmake-build-*/
+
+# модели и временные файлы
+/models/*
+!/models/.gitkeep
+*.gguf
+*.ggml
+*.bin
+
+# llama.cpp — отдельный git-репозиторий-зависимость
+/llama.cpp/
+
+# редакторы и ОС
+*.swp
+*~
+.DS_Store
+.idea/
+.vscode/
